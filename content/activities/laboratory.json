@@ -1,0 +1,12 @@
+{
+  "title": "Laboratory work 1 (placeholder)",
+  "date": "2026-02-01",
+  "image": "/uploads/laboratory.svg",
+  "text": "Replace with your own photo and description.",
+  "details": "[Write about the event: where it was, what you presented, what you learned.]",
+  "gallery": [
+    "/uploads/laboratory.svg",
+    "/uploads/laboratory.svg"
+  ],
+  "category": "Laboratory work"
+}

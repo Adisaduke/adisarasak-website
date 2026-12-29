@@ -1,0 +1,370 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "Adisaduke/adisarasak-website",
+    "branch": "main"
+  },
+  "media_folder": "static/uploads",
+  "public_folder": "/uploads",
+  "collections": [
+    {
+      "name": "publications",
+      "label": "Publications",
+      "folder": "content/publications",
+      "create": true,
+      "delete": true,
+      "extension": "json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string",
+          "required": true
+        },
+        {
+          "name": "status",
+          "label": "Status",
+          "widget": "select",
+          "required": false,
+          "options": [
+            "Published",
+            "Under Review",
+            "In Preparation",
+            "Accepted"
+          ]
+        },
+        {
+          "name": "venue",
+          "label": "Journal or conference",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "year",
+          "label": "Year",
+          "widget": "number",
+          "required": false,
+          "value_type": "int"
+        },
+        {
+          "name": "doi",
+          "label": "DOI",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "authors",
+          "label": "Authors",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "abstract",
+          "label": "Abstract",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "order",
+          "label": "Position (1 shows first)",
+          "widget": "number",
+          "required": false,
+          "value_type": "int"
+        }
+      ]
+    },
+    {
+      "name": "projects",
+      "label": "Projects",
+      "folder": "content/projects",
+      "create": true,
+      "delete": true,
+      "extension": "json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string",
+          "required": true
+        },
+        {
+          "name": "summary",
+          "label": "Summary",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "order",
+          "label": "Position (1 shows first)",
+          "widget": "number",
+          "required": false,
+          "value_type": "int"
+        }
+      ]
+    },
+    {
+      "name": "activities",
+      "label": "Activities & Gallery",
+      "folder": "content/activities",
+      "create": true,
+      "delete": true,
+      "extension": "json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string",
+          "required": true
+        },
+        {
+          "name": "category",
+          "label": "Group",
+          "widget": "relation",
+          "collection": "site",
+          "file": "profile",
+          "value_field": "categories.*.name",
+          "search_fields": [
+            "categories.*.name"
+          ],
+          "required": true
+        },
+        {
+          "name": "date",
+          "label": "Date (YYYY-MM-DD)",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "image",
+          "label": "Image",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "text",
+          "label": "Text",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "details",
+          "label": "Full story",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "gallery",
+          "label": "More photos",
+          "widget": "list",
+          "required": false,
+          "field": {
+            "name": "photo",
+            "label": "Photo",
+            "widget": "image"
+          }
+        }
+      ]
+    },
+    {
+      "name": "site",
+      "label": "My details and CV",
+      "files": [
+        {
+          "name": "profile",
+          "label": "Profile, links and CV",
+          "file": "content/profile.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "widget": "string",
+              "required": true
+            },
+            {
+              "name": "fullName",
+              "label": "Full name",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "intro",
+              "label": "Short introduction",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "About",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "photo",
+              "label": "Photo",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "linkedin",
+              "label": "LinkedIn link",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "scholar",
+              "label": "Google Scholar link",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "orcid",
+              "label": "ORCID link",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "github",
+              "label": "GitHub link",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "cv",
+              "label": "CV (PDF)",
+              "widget": "file",
+              "required": false
+            },
+            {
+              "name": "education",
+              "label": "Education",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "degree",
+                  "label": "Degree",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "school",
+                  "label": "School",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "when",
+                  "label": "When",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "interests",
+              "label": "Interests",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "faq",
+              "label": "Faq",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "q",
+                  "label": "Question",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "a",
+                  "label": "Answer",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "heroImage",
+              "label": "Home page picture",
+              "widget": "image",
+              "required": false
+            },
+            {
+              "name": "categories",
+              "label": "Gallery groups",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Group name",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "image",
+                  "label": "Cover picture",
+                  "widget": "image",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "awards",
+              "label": "Awards and memberships",
+              "widget": "list",
+              "required": false,
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "year",
+                  "label": "Year",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

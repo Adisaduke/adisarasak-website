@@ -1,0 +1,12 @@
+{
+  "title": "Conference 1 (placeholder)",
+  "date": "2026-03-01",
+  "image": "/uploads/conference.svg",
+  "text": "Replace with your own photo and description.",
+  "details": "[Write about the event: where it was, what you presented, what you learned.]",
+  "gallery": [
+    "/uploads/conference.svg",
+    "/uploads/conference.svg"
+  ],
+  "category": "Conferences"
+}

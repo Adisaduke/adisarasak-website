@@ -1,0 +1,12 @@
+{
+  "title": "Academic event 2 (placeholder)",
+  "date": "2025-01-01",
+  "image": "/uploads/event.svg",
+  "text": "Replace with your own photo and description.",
+  "details": "[Write about the event: where it was, what you presented, what you learned.]",
+  "gallery": [
+    "/uploads/event.svg",
+    "/uploads/event.svg"
+  ],
+  "category": "Academic events"
+}
