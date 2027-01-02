@@ -1,10 +1,10 @@
 {
   "title": "An Explainable Deep Learning Framework for Integrated Steel Microstructure Classification and Surface Defect Analysis",
-  "venue": "",
-  "year": 2026,
   "status": "Under Review",
-  "doi": "",
-  "order": 2,
-  "authors": "[Add all authors in order]",
-  "abstract": "[Paste the full abstract here]"
+  "venue": "Journal of Engineering and Materials Science",
+  "year": 2026,
+  "doi": "10.21203/rs.3.rs-10158108/v1",
+  "authors": "Adisa Rasak & Samuel Ifada",
+  "abstract": "(This is the preprint not final version yet)\nAutomated analysis of steel microstructures and surface defects is critical for quality control in modern manufacturing. However, existing approaches typically address microstructure classification and defect detection as isolated tasks, limiting their practical applicability in integrated inspection workflows. This study presents a unified deep learning framework that combines ultra-high carbon steel (UHCS) microstructure classification using the UHCS micrograph database, NEU surface defect detection using the NEU surface defect dataset, rule-based severity estimation, and Grad-CAM explainability into a single dual-mode pipeline. For microstructure classification, a ResNet50 model with transfer learning achieved 88.52% ± 1.05% accuracy across three independent training runs on six microstructural classes, outperforming both EfficientNetB3 (87.04% ± 1.05%) and a baseline CNN trained from scratch (76.67%). For surface defect detection, a YOLOv8 model achieved mAP@0.5 of 0.715 ± 0.005 across six defect categories. Severity estimation was performed using a transparent rule-based module whose threshold stability was validated through sensitivity analysis, with 87% of severity assignments remaining consistent under threshold perturbation of ± 0.05. Grad-CAM visualizations confirmed that the classification model focuses on physically meaningful microstructural features, with per-class confidence scores consistent with known metallurgical complexity. The proposed framework moves beyond isolated model predictions toward a practical and interpretable inspection tool suitable for automated steel quality assessment. Results demonstrate strong and reproducible performance across both tasks, with statistical reliability confirmed through three independent training runs.",
+  "order": 2
 }
